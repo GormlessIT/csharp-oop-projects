@@ -1,0 +1,14 @@
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\bin\Debug\net8.0\RandomNameGenerator.exe
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\bin\Debug\net8.0\RandomNameGenerator.deps.json
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\bin\Debug\net8.0\RandomNameGenerator.runtimeconfig.json
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\bin\Debug\net8.0\RandomNameGenerator.dll
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\bin\Debug\net8.0\RandomNameGenerator.pdb
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\obj\Debug\net8.0\RandomNameGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\obj\Debug\net8.0\RandomNameGenerator.AssemblyInfoInputs.cache
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\obj\Debug\net8.0\RandomNameGenerator.AssemblyInfo.cs
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\obj\Debug\net8.0\RandomNameGenerator.csproj.CoreCompileInputs.cache
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\obj\Debug\net8.0\RandomNameGenerator.dll
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\obj\Debug\net8.0\refint\RandomNameGenerator.dll
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\obj\Debug\net8.0\RandomNameGenerator.pdb
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\obj\Debug\net8.0\RandomNameGenerator.genruntimeconfig.cache
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\RandomNameGenerator\RandomNameGenerator\obj\Debug\net8.0\ref\RandomNameGenerator.dll

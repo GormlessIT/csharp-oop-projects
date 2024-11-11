@@ -1,0 +1,14 @@
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\bin\Debug\net8.0\HigherLower.exe
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\bin\Debug\net8.0\HigherLower.deps.json
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\bin\Debug\net8.0\HigherLower.runtimeconfig.json
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\bin\Debug\net8.0\HigherLower.dll
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\bin\Debug\net8.0\HigherLower.pdb
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\obj\Debug\net8.0\HigherLower.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\obj\Debug\net8.0\HigherLower.AssemblyInfoInputs.cache
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\obj\Debug\net8.0\HigherLower.AssemblyInfo.cs
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\obj\Debug\net8.0\HigherLower.csproj.CoreCompileInputs.cache
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\obj\Debug\net8.0\HigherLower.dll
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\obj\Debug\net8.0\refint\HigherLower.dll
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\obj\Debug\net8.0\HigherLower.pdb
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\obj\Debug\net8.0\HigherLower.genruntimeconfig.cache
+C:\Users\karol\Documents\RGU\Master's\Semester 1\Object Oriented Programming\My own Coding Practice\HigherLower\HigherLower\obj\Debug\net8.0\ref\HigherLower.dll
